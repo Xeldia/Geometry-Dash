@@ -1,0 +1,119 @@
+{
+    "geode": "4.5.0",
+    "gd": { 
+        "win": "2.2074", 
+        "android": "2.2074",
+        "mac": "2.2074",
+        "ios": "2.2074"
+    },
+    "version": "v1.4.0",
+    "id": "cdc.level_thumbnails",
+    "name": "Level Thumbnails",
+    "developer": "cdc",
+    "links":{
+        "community": "https://discord.gg/GuagJDsqds",
+        "source": "https://github.com/cdc-sys/level-thumbs-mod"
+    },
+    "description": "Adds thumbnails to levels in search.",
+
+    "resources": {
+        "sprites": [
+            "resources/thumbnailButton.png",
+            "resources/noThumb.png"
+        ]
+    },
+
+    "settings": {
+        "thumbnailButton": {
+            "name": "Enable Thumbnail Button",
+            "description": "Adds a <cj>button</c> in the <cy>Level Page</c> that lets you view the thumbnail of the level you are currently on.",
+            "type": "bool",
+            "default": true
+        },
+        "cache-limit": {
+            "name": "Cache Limit",
+            "description": "The amount of thumbnails that are cached in memory (Lower this if you have a low amount of available memory).",
+            "type": "int",
+            "min": 0,
+            "default": 50
+        },
+        "lists-limit-enabled":{
+            "name":"Enable Thumbnail Limit In Lists",
+            "description": "Allows you to <cy>limit</c> the amount of thumbnails shown in level lists.\n<cy>Enable this setting if you experience lag when loading larger lists.</c>",
+            "type":"bool",
+            "default":false
+        },
+        "level-lists-limit":{
+            "name":"Limit",
+            "description":"Thumbnails won't be shown past the level with the limit as it's place in the list.",
+            "type":"int",
+            "default":5,
+            "enable-if": "lists-limit-enabled"
+        },
+        "enable-thumbnail-taking":{
+            "name":"In-Game Thumbnail Taking (EXPERIMENTAL)",
+            "description": "<cr>HEAVILY WIP, EXPECT ISSUES.</c>",
+            "type":"bool",
+            "default":false
+        },
+        "level-thumbnails-url-new": {
+            "name": "Level Thumbnails URL",
+            "description": "This is the url where the mod will fetch the thumbnails. Leave default for original.",
+            "type": "string",
+            "match": "(http|https):\\/\\/([\\w_-]+(?:(?:\\.[\\w_-]+)+))([\\w.,@?^=%&:\\/~+#-]*[\\w@?^=%&\\/~+#-])",
+            "filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ:.-_/",
+            "default": "https://levelthumbs.prevter.me/thumbnail"
+        },
+        "legacy-url":{
+            "name":"Legacy URL",
+            "description": "Turn this on if you're using a server that still uses the old <cj>png</c> format",
+            "type":"bool",
+            "default":false
+        },
+        "level-thumbnails-url": {
+            "name": "Legacy Images URL",
+            "description": "This is the url where the mod will fetch the thumbnails. Leave default for original.\n(Legacy PNGs)",
+            "type": "string",
+            "match": "(http|https):\\/\\/([\\w_-]+(?:(?:\\.[\\w_-]+)+))([\\w.,@?^=%&:\\/~+#-]*[\\w@?^=%&\\/~+#-])",
+            "filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ:.-_/",
+            "enable-if": "legacy-url",
+            "default": "https://tjcsucht.net/levelthumbs"
+        },
+        "level-bg":{
+            "name":"Level BG",
+            "description": "Enable displaying thumbnails as the background in the online level screen.",
+            "type": "bool",
+            "default":true
+        },
+        "darkening":{
+            "name": "Level BG Darkening",
+            "type":"int",
+            "min": 1,
+            "max":255,
+            "enable-if": "level-bg",
+            "default":100
+        },
+        "enable-blur":{
+            "name":"Level BG Blur",
+            "type":"bool",
+            "enable-if": "level-bg",
+            "default":false
+        },
+        "blur-strength":{
+            "name":"Level BG Blur Strength",
+            "description": "How blurred the background will be.",
+            "type":"int",
+            "min": 1,
+            "max": 10,
+            "default":2,
+            "enable-if": "enable-blur"
+        }
+    },
+
+    "dependencies": [{
+        "id": "geode.node-ids",
+        "version": ">=1.7.1",
+        "importance": "required"
+    }]
+    
+}

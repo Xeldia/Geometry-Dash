@@ -1,0 +1,29 @@
+{
+	"geode": "4.6.3",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "tobyadd.gdh",
+	"name": "GDH",
+	"version": "v5.0.0-beta.8",
+	"developer": "TobyAdd",
+	"description": "GDH is an open-source Geometry Dash mod menu that aims to improve the game's performance and add new features",
+	"early-load": true,
+	"resources": {
+		"sprites": [
+			"res/*.png"
+		]
+	},
+	"settings": {
+        "legacy-render": {
+            "name": "Legacy Render",
+            "description": "Possibly fix menu rendering issues on older devices",
+            "type": "bool",
+            "default": false,
+			"requires-restart": true
+        }
+    }
+}

@@ -1,0 +1,28 @@
+17:59:49 INFO  [Main] [Geode]: Running Geode v4.9.0 in Geometry Dash v2.2074 on Windows
+17:59:49 INFO  [Main] [Geode]: Setting up internal mod
+17:59:49 INFO  [Main] [Geode]: Setting up loader
+17:59:49 INFO  [Main] [Geode]:   Loading launch arguments
+17:59:49 INFO  [Main] [Geode]:   Setting up crash handler
+17:59:49 INFO  [Main] [Geode]:   Loading hooks
+17:59:49 INFO  [Main] [Geode]:   Setting up directories
+17:59:49 INFO  [Main] [Geode]:   Refreshing mod graph
+17:59:49 INFO  [Main] [Geode]:     Queueing mods
+17:59:49 INFO  [Main] [Geode]:     Populating mod list
+17:59:49 WARN  [Main] [Geode]:         Unable to load data for "thesillydoggo.qolmod": Unable to parse saved values: expected comma at <input>:128:34
+17:59:49 INFO  [Main] [Geode]:     Building mod graph
+17:59:49 INFO  [Main] [Geode]:     Ordering mod stack
+17:59:49 INFO  [Main] [Geode]:     Loading early mods
+17:59:49 INFO  [Main] [Geode]:       Loading mod thesillydoggo.qolmod v1.8.0
+17:59:49 INFO  [Main] [Geode]:       Loading mod tobyadd.gdh v5.0.0-beta.8
+17:59:49 INFO  [Main] [Geode]: Starting loader update check
+17:59:49 INFO  [Main] [Geode]: Entry took 0.03s
+17:59:50 INFO  [Main] [Geode]: Loading non-early mods
+17:59:50 INFO  [Main] [Geode]:   Loading mod geode.node-ids v1.21.1
+17:59:50 INFO  [Main] [Geode]: Latest Geode version is v4.9.0
+17:59:50 INFO  [Main] [Geode]:   Loading mod cdc.level_thumbnails v1.4.0
+17:59:50 INFO  [Main] [Geode]:   Loading mod geode.custom-keybinds v1.11.0
+17:59:50 INFO  [Main] [Geode]:   Loading mod syzzi.click_between_frames v1.4.6
+17:59:50 INFO  [Main] [Geode]:   Finding problems
+17:59:51 INFO  [Main] [Geode]: All mods up to date!
+18:08:01 INFO  [Main] [Geode]: Saving mod data...
+18:08:01 INFO  [Main] [Geode]:   Took 0.008s

@@ -1,0 +1,28 @@
+16:46:37 INFO  [Main] [Geode]: Running Geode v4.9.0 in Geometry Dash v2.2074 on Windows
+16:46:37 INFO  [Main] [Geode]: Setting up internal mod
+16:46:37 INFO  [Main] [Geode]: Setting up loader
+16:46:37 INFO  [Main] [Geode]:   Loading launch arguments
+16:46:37 INFO  [Main] [Geode]:   Setting up crash handler
+16:46:37 INFO  [Main] [Geode]:   Loading hooks
+16:46:37 INFO  [Main] [Geode]:   Setting up directories
+16:46:37 INFO  [Main] [Geode]:   Refreshing mod graph
+16:46:37 INFO  [Main] [Geode]:     Queueing mods
+16:46:37 INFO  [Main] [Geode]:     Populating mod list
+16:46:37 INFO  [Main] [Geode]:     Building mod graph
+16:46:37 INFO  [Main] [Geode]:     Ordering mod stack
+16:46:37 INFO  [Main] [Geode]:     Loading early mods
+16:46:37 INFO  [Main] [Geode]:       Loading mod thesillydoggo.qolmod v1.8.0
+16:46:37 INFO  [Main] [Geode]:       Loading mod tobyadd.gdh v5.0.0-beta.8
+16:46:37 INFO  [Main] [Geode]: Starting loader update check
+16:46:37 INFO  [Main] [Geode]: Entry took 0.025s
+16:46:38 INFO  [Main] [Geode]: Loading non-early mods
+16:46:38 INFO  [Main] [Geode]:   Loading mod geode.node-ids v1.21.1
+16:46:38 INFO  [Main] [Geode]: Latest Geode version is v4.9.0
+16:46:38 INFO  [Main] [Geode]:   Loading mod cdc.level_thumbnails v1.4.0
+16:46:38 INFO  [Main] [Geode]:   Loading mod geode.custom-keybinds v1.11.0
+16:46:38 INFO  [Main] [Geode]:   Loading mod syzzi.click_between_frames v1.4.6
+16:46:38 INFO  [M>] [Click Betw>]: Physics bypass patch: [72, 185, 228, 217, 214, 38, 251, 127, 0, 0, 68, 139, 25] at 0x7ff7944022ca
+16:46:38 INFO  [Main] [Geode]:   Finding problems
+16:46:39 INFO  [Main] [Geode]: All mods up to date!
+16:54:09 INFO  [Main] [Geode]: Saving mod data...
+16:54:09 INFO  [Main] [Geode]:   Took 0.008s

@@ -1,0 +1,21 @@
+14:32:20 INFO  [Main] [Geode]: Running Geode v4.9.0 in Geometry Dash v2.2074 on Windows
+14:32:20 INFO  [Main] [Geode]: Setting up internal mod
+14:32:20 INFO  [Main] [Geode]: Setting up loader
+14:32:20 INFO  [Main] [Geode]:   Loading launch arguments
+14:32:20 INFO  [Main] [Geode]:   Setting up crash handler
+14:32:20 INFO  [Main] [Geode]:   Loading hooks
+14:32:20 INFO  [Main] [Geode]:   Setting up directories
+14:32:20 INFO  [Main] [Geode]:   Refreshing mod graph
+14:32:20 INFO  [Main] [Geode]:     Queueing mods
+14:32:20 INFO  [Main] [Geode]:     Populating mod list
+14:32:20 INFO  [Main] [Geode]:     Building mod graph
+14:32:20 INFO  [Main] [Geode]:     Ordering mod stack
+14:32:20 INFO  [Main] [Geode]:     Loading early mods
+14:32:20 INFO  [Main] [Geode]: Starting loader update check
+14:32:20 INFO  [Main] [Geode]: Entry took 0.048s
+14:32:21 INFO  [Main] [Geode]: Loading non-early mods
+14:32:21 INFO  [Main] [Geode]:   Finding problems
+14:32:21 INFO  [Main] [Geode]: Latest Geode version is v4.9.0
+14:32:23 INFO  [Main] [Geode]: All mods up to date!
+14:32:35 INFO  [Main] [Geode]: Saving mod data...
+14:32:35 INFO  [Main] [Geode]:   Took 0.001s

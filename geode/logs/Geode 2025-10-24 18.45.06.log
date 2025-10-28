@@ -1,0 +1,27 @@
+18:45:06 INFO  [Main] [Geode]: Running Geode v4.9.0 in Geometry Dash v2.2074 on Windows
+18:45:06 INFO  [Main] [Geode]: Setting up internal mod
+18:45:06 INFO  [Main] [Geode]: Setting up loader
+18:45:06 INFO  [Main] [Geode]:   Loading launch arguments
+18:45:06 INFO  [Main] [Geode]:   Setting up crash handler
+18:45:06 INFO  [Main] [Geode]:   Loading hooks
+18:45:06 INFO  [Main] [Geode]:   Setting up directories
+18:45:06 INFO  [Main] [Geode]:   Refreshing mod graph
+18:45:06 INFO  [Main] [Geode]:     Queueing mods
+18:45:06 INFO  [Main] [Geode]:     Populating mod list
+18:45:06 INFO  [Main] [Geode]:     Building mod graph
+18:45:06 INFO  [Main] [Geode]:     Ordering mod stack
+18:45:06 INFO  [Main] [Geode]:     Loading early mods
+18:45:06 INFO  [Main] [Geode]:       Loading mod thesillydoggo.qolmod v1.8.0
+18:45:06 INFO  [Main] [Geode]:       Loading mod tobyadd.gdh v5.0.0-beta.8
+18:45:06 INFO  [Main] [Geode]: Starting loader update check
+18:45:06 INFO  [Main] [Geode]: Entry took 0.026s
+18:45:07 INFO  [Main] [Geode]: Loading non-early mods
+18:45:07 INFO  [Main] [Geode]:   Loading mod geode.node-ids v1.21.1
+18:45:07 INFO  [Main] [Geode]:   Loading mod cdc.level_thumbnails v1.4.0
+18:45:07 INFO  [Main] [Geode]: Latest Geode version is v4.9.0
+18:45:07 INFO  [Main] [Geode]:   Loading mod geode.custom-keybinds v1.11.0
+18:45:07 INFO  [Main] [Geode]:   Loading mod syzzi.click_between_frames v1.4.6
+18:45:07 INFO  [Main] [Geode]:   Finding problems
+18:45:08 INFO  [Main] [Geode]: All mods up to date!
+19:03:02 INFO  [Main] [Geode]: Saving mod data...
+19:03:02 INFO  [Main] [Geode]:   Took 0.008s

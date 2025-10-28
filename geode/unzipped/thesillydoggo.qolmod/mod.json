@@ -1,0 +1,66 @@
+{
+	"geode": "4.4.0",
+	"version": "v1.8.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"early-load": true,
+	"id": "thesillydoggo.qolmod",
+	"name": "QOLMod",
+	"developer": "TheSillyDoggo",
+	"description": "The Best Free Geode Mod Menu!",
+	"links": {
+		"source": "https://github.com/TheSillyDoggo/GeodeMenu",
+		"community": "https://discord.gg/8CFcZNh4CW"
+	},
+	"resources": {
+        "files": [
+            "resources/fonts/*.ttf",
+			"resources/*.png",
+			"resources/*.glsl",
+			"resources/*.hlsl",
+			"resources/*.wav",
+			"resources/*.md",
+			"resources/*.ini",
+			"resources/translations/langs/*.json"
+        ],
+		"sprites": [
+			"resources/sprites/*.png"
+		]
+    },
+	"settings": {
+		"set-bind": { 
+			"type": "custom"
+		}
+	},
+	"tags": [
+		"cheat",
+		"gameplay",
+		"utility",
+		"customization",
+		"universal"
+	],
+	"incompatibilities": [
+        {
+            "id": "TheSillyDoggo.Cheats",
+            "version": "*",
+            "importance": "superseded"
+        },
+		{
+			"id": "camila314.text-select",
+			"version": "<=1.1.1",
+			"importance": "conflicting",
+			"platforms": [
+				"android"
+			]
+		}
+    ],
+	"api": {
+		"include": [
+			"src/Hacks/SafeMode.hpp"
+		]
+	}
+}
